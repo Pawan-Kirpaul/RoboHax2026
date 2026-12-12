@@ -57,7 +57,7 @@ The original release archive contains the following source files:
 
 ## Getting started
 
-The original application uses Windows, Python, ESP32 Bluepad32 and ABR voice recognition through Ubuntu WSL. Its local dashboard is hosted at `http://127.0.0.1:8770/`. Refer to the original release instructions when the source archive is added.
+The original application uses Windows, Python, ESP32 Bluepad32 and ABR voice recognition through Ubuntu WSL. Its local dashboard is hosted at `http://127.0.0.1:8770/`. See [START-HERE.md](START-HERE.md) for the full setup and command reference.
 
 ## Validation
 
@@ -65,7 +65,7 @@ The supplied v6.0 validation record reports a successful firmware build and 22 r
 
 ## Repository status
 
-Project documentation is available. The original source archive has not yet been uploaded.
+The original v6.0 source archive, firmware and compiled binaries are included in this repository.
 
 ## Author
 

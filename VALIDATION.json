@@ -1,0 +1,12 @@
+{
+  "app_version": "6.0",
+  "firmware_version": 6,
+  "mode": "RAW full motor output, no IMU",
+  "tests": 22,
+  "build": "passed",
+  "packet_output": "100% verified with simulated serial",
+  "uploaded": false,
+  "left_ports": "1,2,3 inverted; neutral90 preserved; firmware compiled",
+  "up_sequence": "Forward1s then P4=0/P9=180; order and cancellation verified with simulated calls",
+  "redo": "P4=180/P9=0; wait1s; P4=0/P9=180; no drive; cancellation verified"
+}
