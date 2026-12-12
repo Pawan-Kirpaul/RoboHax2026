@@ -63,15 +63,6 @@ The original application uses Windows, Python, ESP32 Bluepad32 and ABR voice rec
 
 The supplied v6.0 validation record reports a successful firmware build and 22 regression tests. Bluetooth packet output was checked using simulated serial. This does not constitute independent verification or a physical robot test.
 
-## Roadmap
-
-- Continuous keyboard control
-- Autonomous recording and replay
-- Integrated offline simulation
-- Camera-assisted drift correction and colour recognition
-
-These are planned upgrades, not features of the original v6.0 release.
-
 ## Repository status
 
 Project documentation is available. The original source archive has not yet been uploaded.
