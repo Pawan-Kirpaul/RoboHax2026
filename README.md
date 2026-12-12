@@ -9,13 +9,13 @@
 ![Python](https://img.shields.io/badge/language-Python-3776AB)
 ![Tests](https://img.shields.io/badge/reported_tests-22-success)
 
-Competition robot control software developed for MiniBot robotics.
+Competition robot control software developed for the [Lord of Robots](https://lordofrobots.com/) MiniBot competition.
 
 </div>
 
 ## Overview
 
-PK MiniBot combines a laptop-hosted control dashboard, voice recognition and Bluetooth communication with ESP32 firmware. This repository documents the original winning controller release, v6.0.
+PK MiniBot combines a laptop-hosted control dashboard, voice recognition and Bluetooth communication with ESP32 firmware. This repository documents the original winning controller release, v6.0, developed for the Lord of Robots MiniBot competition.
 
 ## Features
 
