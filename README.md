@@ -9,13 +9,41 @@
 ![Python](https://img.shields.io/badge/language-Python-3776AB)
 ![Tests](https://img.shields.io/badge/reported_tests-22-success)
 
-Competition robot control software developed for the [Lord of Robots](https://lordofrobots.com/) MiniBot competition.
+Developed for the [Lord of Robots MiniBot Autonomous Control Challenge](https://lordofrobots.com/pages/robohax2026) — October 24, 2026.
 
 </div>
 
 ## Overview
 
-PK MiniBot combines a laptop-hosted control dashboard, voice recognition and Bluetooth communication with ESP32 firmware. This repository documents the original winning controller release, v6.0, developed for the Lord of Robots MiniBot competition.
+PK MiniBot is a voice-enabled augmented-control robotics project combining a laptop-hosted dashboard, speech recognition, Bluetooth communication and ESP32 firmware. This repository preserves the original competition controller, v6.0.
+
+## Competition — Sector Siege Autonomous Control Challenge
+
+| Event | Details |
+| --- | --- |
+| Competition | ROBOHAX 2026 — MiniBot Autonomous Control Challenge |
+| Date | October 24, 2026 |
+| Venue | SPUR Innovation Centre, Waterloo, Ontario, Canada |
+| Game | Sector Siege |
+| Format | Three scored 90-second attempts |
+| Control approach | Voice-enabled augmented control |
+
+The challenge required teams to develop a MiniBot capable of completing Sector Siege scoring tasks without conventional direct teleoperation. Robots competed to claim movable tiles and fixed platforms, with rankings based on the average performance across three attempts. The rules allowed external processing and eligible supervisory input, making software architecture and reliability important engineering considerations.
+
+Source: [Official ROBOHAX 2026 event information and challenge rules](https://lordofrobots.com/pages/robohax2026).
+
+## My engineering solution
+
+Rather than relying on a conventional joystick alone, I developed a voice-enabled control architecture that separates command recognition, behavior execution and hardware actuation.
+
+- **Voice recognition:** Integrated microphone capture and speech recognition so spoken commands could be interpreted by the laptop application.
+- **Command processing:** Developed a Python command layer that translates recognized inputs into predefined robot behaviors, including timed movement and mechanism macros.
+- **Wireless communication:** Used Bluetooth to send commands from the laptop to the robot's LoR Core controller.
+- **Embedded control:** Implemented ESP32 firmware responsible for executing movement and mechanism commands.
+- **Operator dashboard:** Built a local browser interface to manage the connection, issue commands and monitor the control session.
+- **Reliability:** Incorporated stopping logic, connection-loss protection, a match-duration limit and simulated serial regression tests.
+
+This approach reduced the need for repetitive manual inputs by packaging robot actions into reusable commands. It is best described as voice-enabled augmented control rather than fully independent perception and navigation. The v6.0 release documents the implemented system, not a hypothetical redesign.
 
 ## Features
 
